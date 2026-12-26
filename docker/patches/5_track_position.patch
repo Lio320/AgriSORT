@@ -1,0 +1,7 @@
+--- a/tracker/tracker.py
++++ b/tracker/tracker.py
+@@ -177,3 +177,3 @@
+         for i, track in enumerate(self.tracks):
+-            if track.id not in associated_tracks:
++            if i not in associated_tracks:
+                 non_associated_tracks.append(i)

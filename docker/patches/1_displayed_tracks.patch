@@ -1,0 +1,9 @@
+--- a/agriSORT.py
++++ b/agriSORT.py
+@@ -63,3 +63,5 @@
+             for track in tracker.tracks:
+-                if opt.visualize and track.display:
++                if not track.display:
++                    continue
++                if opt.visualize:
+                     frame = visualizer.draw_track(track, frame)

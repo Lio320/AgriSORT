@@ -1,0 +1,16 @@
+--- a/tracker/tracker.py
++++ b/tracker/tracker.py
+@@ -171,2 +171,4 @@
+ 
++        rejected = [iou_matrix[m, t] == 0 for m, t in zip(associated_measurements, associated_tracks)]
++
+         for i, ass in enumerate(associated_measurements):
+@@ -176,2 +178,8 @@
+ 
++        if any(rejected):
++            rejected = np.array(rejected)
++            non_associated_measurements.extend(associated_measurements[rejected])
++            associated_measurements = associated_measurements[~rejected]
++            associated_tracks = associated_tracks[~rejected]
++
+         for i, track in enumerate(self.tracks):

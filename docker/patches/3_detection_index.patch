@@ -1,0 +1,7 @@
+--- a/tracker/tracker.py
++++ b/tracker/tracker.py
+@@ -173,3 +173,3 @@
+             for non_ass in non_associated_measurements:
+-                if non_ass <= ass:
++                if non_ass <= associated_measurements[i]:
+                     associated_measurements[i] += 1

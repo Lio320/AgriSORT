@@ -1,0 +1,7 @@
+--- a/agriSORT.py
++++ b/agriSORT.py
+@@ -68,3 +68,3 @@
+                     temp = str(mot[0]) + ', ' + str(mot[1]) + ', ' + str(mot[2]) + ', ' + str(mot[3])
+-                    f.write(str(i-1) + ', ' + str(track.id) + ', ' + temp + ', -1, -1, -1, -1' + '\n')
++                    f.write(str(i) + ', ' + str(track.id) + ', ' + temp + ', -1, -1, -1, -1' + '\n')
+             if opt.visualize:
